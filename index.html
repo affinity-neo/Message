@@ -65,9 +65,7 @@ svg{width:16px;height:16px;stroke:currentColor;fill:none;stroke-width:1.8;stroke
 </header>
 <main>
   <section class="card">
-    <h2>카테고리</h2>
     <div id="cats"></div>
-    <h2 style="margin-top:20px">입력</h2>
     <div id="form"></div>
   </section>
   <section class="card sticky">
@@ -106,22 +104,18 @@ const f4n=[["name","작가 이름","예: 홍길동"],["kyobo","교보문고 링�
 const A4=(v,p)=>"Affinity Universe: 작가라는 새로운 이름의 시작.\n\n"+nm(v)+" 작가님, 첫 출간을 진심으로 축하드립니다. 빛나는 첫 발걸음을 함께하게 되어 영광입니다.\n작품이 소개된 공식 채널과 정산 가이드를 안내해 드립니다.\n\n"+links4(v,p)+"\n어피니티 유니버스는 투명하게, 온전히 100% 작가님의 권리를 위해 지원합니다.\nAffinity Universe";
 const B4=(v,p)=>"Affinity Universe: 이야기는 계속됩니다, 당신의 이름으로.\n\n"+nm(v)+" 작가님, 새로운 작품의 출간을 진심으로 축하드립니다. 더 깊어진 작가님의 다음 페이지를 어피니티 유니버스가 함께 엽니다.\n\n"+links4(v,p)+"\n어피니티 유니버스는 투명하게, 온전히 100% 작가님의 권리를 위해 지원합니다.\nAffinity Universe";
 const CATS=[
- {id:"c1",grp:"출간",label:"1차 최종 정보",img:"pkg",f:[["title","저서명",""],["name","저자명","예: 홍길동"],["birth","생년월일","예: 150306"]],
-  b:v=>"Affinity Universe: 상상이 예술이 되는 시간.\n\n작가님의 제출하신 원고의 그림책 전문 편집 공정이 시작됩니다.\n\nProject Timeline\n· 리터칭 & 레이아웃 편집 : 약 7-8주\n*대기자가 많을 경우 기간이 더 소요될 수 있습니다.\n\n· 도서 유통 및 등록 : 완료 후 약 7-10일\n*일정은 유통사 사정에 따라 유연하게 조정될 수 있습니다.\n\n📌 도서 등록을 위해 아래 정보를 확인해 주시기 바랍니다. 저서명은 확정 이후 변경이 불가하오니, 마지막으로 신중한 검토를 부탁드립니다.\n\n1. 등록 정보 최종 확인\n• 저서명: "+(v.title||"[작품 이름]")+"\n• 저자명: "+(v.name||"[작가 이름]")+"\n• 생년월일: "+(v.birth||"[작가 생년월일]")+"\n\n해당 사항이 맞다면, ‘확인 완료’ 답변을 남겨주세요 :)\n\n➜ 출판 과정 보러가기\nhttps://blog.naver.com/affinityuniverse/224335107251\n\n2. Next Level for Your Work\n➜ 출간 패키지를 확인해주세요\nhttps://blog.naver.com/affinityuniverse/224329016907\n\n작품의 가치를 더할 수 있는 서비스의 추가 진행을 원하실 경우,\n회신 주시면 신청을 도와드리겠습니다.\n\n작가님의 작품이 독자의 손 위에서 가장 완벽하게 펼쳐지도록. 그 설레는 여정을 함께 완성하겠습니다.\nAffinity Universe"},
- {id:"c3",grp:"출간",label:"3차 유통 시작",img:null,f:[["name","작가 이름","예: 홍길동"]],
-  b:v=>"Affinity Universe: 노력으로 빚어낸 작품, 이제 세상의 무대로.\n\n"+nm(v)+"작가님, 진심으로 축하드립니다.\n직접 공들여 완성하신 그림책이 이제 더 넓은 세계를 만납니다.\n\n· 서점 업로드 완료 예정일: 유페이퍼 가입 후 약 7-10일 후\n*일정은 유통사 사정에 따라 유연하게 조정될 수 있습니다.\n\n실력이 작품이 되고, 작품이 브랜드가 되는 곳.\nAffinity Universe"},
- {id:"c4a",grp:"국내",label:"4차 최초 출간",img:"congrat",f:f4n,b:v=>A4(v,false)},
- {id:"c4ap",grp:"국내",label:"4차 최초 출간 패키지",img:"congrat",f:f4,b:v=>A4(v,true)},
- {id:"c4b",grp:"국내",label:"4차 연재 출간",img:"congrat",f:f4n,b:v=>B4(v,false)},
- {id:"c4bp",grp:"국내",label:"4차 연재 출간 패키지",img:"congrat",f:f4,b:v=>B4(v,true)},
- {id:"c5a",grp:"해외",label:"5차 최초 출간",img:"congrat",f:[...f5a,...f5i],
+ {id:"c4a",grp:"국내",label:"최초",img:"congrat",f:f4n,b:v=>A4(v,false)},
+ {id:"c4ap",grp:"국내",label:"최초 패키지",img:"congrat",f:f4,b:v=>A4(v,true)},
+ {id:"c4b",grp:"국내",label:"연재",img:"congrat",f:f4n,b:v=>B4(v,false)},
+ {id:"c4bp",grp:"국내",label:"연재 패키지",img:"congrat",f:f4,b:v=>B4(v,true)},
+ {id:"c5a",grp:"해외",label:"최초",img:"congrat",f:[...f5a,...f5i],
   b:v=>"Affinity Universe: 이제, 전 세계가 당신의 그림책을 읽습니다.\n\n"+nm(v)+" 작가님, 글로벌 작가 데뷔를 진심으로 축하드립니다.\n\n\n"+g5(v,false)+"\nSettlement Guide\n해외 판매에 따른 정산 주기와 지급 방식 안내입니다.\n\n· 가이드 확인: https://buly.kr/HSYy7cP\n\n· 열람 코드: 2026\n\n상상이 예술이 되어 전 세계에 펼쳐지는 순간.\n그 모든 발걸음에 함께하겠습니다.\nAffinity Universe"},
- {id:"c5b",grp:"해외",label:"5차 연재 출간",img:"congrat",f:[...f5a,...f5s],
+ {id:"c5b",grp:"해외",label:"연재",img:"congrat",f:[...f5a,...f5s],
   b:v=>"Affinity Universe: 이야기는 계속됩니다, 전 세계의 언어로.\n\n"+nm(v)+" 작가님, 새로운 작품의 글로벌 출간을 축하드립니다.\n더 넓은 세상에서 기다리고 있는 독자들을 위해, 공식 채널과 프로모션 킷을 안내해 드립니다.\n\n"+g5(v,true)+"\n작가님의 세계가 더 넓게 흐르도록.\nAffinity Universe"},
  {id:"g1",grp:"굿즈",label:"국내",img:null,goods:true,f:[["name","작가 이름","예: 길동이"]],b:(v,g)=>goodsText(v,g,false)},
  {id:"g2",grp:"굿즈",label:"해외",img:null,goods:true,f:[["name","작가 이름","예: 길동이"]],b:(v,g)=>goodsText(v,g,true)}
 ];
-const S={cur:"c1",vals:{},goods:[{name:"STICKER",link:""},{name:"NOTE",link:""}]};
+const S={cur:"c4a",vals:{},goods:[{name:"STICKER",link:""},{name:"NOTE",link:""}]};
 const $=id=>document.getElementById(id);
 const esc=s=>String(s).replace(/"/g,"&quot;").replace(/</g,"&lt;");
 function cat(){return CATS.find(c=>c.id===S.cur)}

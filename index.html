@@ -87,9 +87,9 @@ const ICON={up:'<svg viewBox="0 0 24 24"><path d="M6 14l6-6 6 6"/></svg>',down:'
 const L=(items)=>items.filter(i=>i[1].trim()).map(i=>"· "+i[0]+" : "+i[1].trim()).join("\n\n");
 const nm=v=>(v.name||"[이름]");
 const dom=[["bk","교보문고","[링크]"],["al","알라딘","[링크]"],["y","YES24","[링크]"]];
-const links4=(v,pkg)=>"Official Links\n국내 주요 서점\n\n"+L([["교보문고",v.kyobo||""],["알라딘",v.aladin||""],["YES24",v.yes24||""]])+"\n\n\nPromotion Kit\n공식 채널\n\n"+L(pkg?[["기사",v.interview||""],["블로그",v.blog||""],["유튜브",v.youtube||""],["인스타",v.insta||""]]:[["블로그",v.blog||""]])+"\n\n\nSettlement Guide\n\n· 정산 가이드 : https://buly.kr/jayvhe\n\n· 열람 코드: 2026\n\n";
+const links4=(v,pkg)=>"Official Links\n국내 주요 서점\n\n"+L([["교보문고",v.kyobo||""],["알라딘",v.aladin||""],["YES24",v.yes24||""]])+"\n\n\nPromotion Kit\n공식 채널\n\n"+L(pkg?[["인터뷰 기사",v.interview||""],["공식 블로그",v.blog||""],["유튜브",v.youtube||""],["인스타그램",v.insta||""]]:[["공식 블로그",v.blog||""]])+"\n\n\nSettlement Guide\n\n· 정산 가이드 : https://buly.kr/jayvhe\n\n· 열람 코드: 2026\n\n";
 const f4=[["name","이름","예: 홍길동"],["kyobo","교보문고",""],["aladin","알라딘",""],["yes24","YES24",""],["interview","기사",""],["blog","블로그",""],["youtube","유튜브",""],["insta","인스타",""]];
-const g5=(v,ser)=>"Global & Official Links\n전 세계 주요 플랫폼에서 작가님의 작품을 만나보세요.\n\n"+L([["Amazon",v.amazon||""],["Google",v.gplay||""],["Apple",v.apple||""],["국내 (교보/알라딘/YES24)",v.domestic||""]])+"\n\n\nGlobal Promotion Kit\n작가님의 행보를 더 선명하게 전할 공식 콘텐츠입니다.\n\n"+L([["기사",v.interview||""],["블로그",v.blog||""],["유튜브",v.youtube||""],["인스타",v.insta||""]])+"\n\n";
+const g5=(v,ser)=>"Global & Official Links\n전 세계 주요 플랫폼에서 작가님의 작품을 만나보세요.\n\n"+L([["Amazon",v.amazon||""],["Google Play",v.gplay||""],["Apple Books",v.apple||""],["국내 (교보/알라딘/YES24)",v.domestic||""]])+"\n\n\nGlobal Promotion Kit\n작가님의 행보를 더 선명하게 전할 공식 콘텐츠입니다.\n\n"+L([["인터뷰 기사",v.interview||""],["공식 블로그",v.blog||""],["유튜브",v.youtube||""],["인스타그램",v.insta||""]])+"\n\n";
 const f5a=[["name","이름","예: 홍길동"],["amazon","Amazon",""],["gplay","Google",""],["apple","Apple",""],["domestic","국내 (교보/알라딘/YES24)",""],["interview","기사",""]];
 const f5i=[["blog","블로그",""],["youtube","유튜브",""],["insta","인스타",""]];
 const f5s=[["blog","블로그",""],["youtube","유튜브",""],["insta","인스타",""]];
